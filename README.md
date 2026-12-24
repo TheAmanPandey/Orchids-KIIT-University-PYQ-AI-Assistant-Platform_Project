@@ -102,7 +102,7 @@ Beyond simple search, Orchids provides **grounded multi-model AI reasoning**, **
 - **What It Does**: Provides an immediate channel for university students to submit feedback, report missing papers, or request feature enhancements.
 - **How It Works**:
   - Accessible via the dedicated **Feedback** button in the top navigation bar on desktop and the slide-out navigation drawer on mobile.
-  - Automatically launches Gmail web client with pre-configured recipient address (`2305113@kiit.ac.in`) and pre-filled subject line (`Feedback for Orchids`).
+  - Automatically launches a Google Form, providing users a comprehensive way to tell about their experience with the platform.
 
 ---
 
